@@ -1,1 +1,5 @@
+
 venv/
+
+# FUSE hidden temp files
+.fuse_hidden*
